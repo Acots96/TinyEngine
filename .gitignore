@@ -1,0 +1,131 @@
+# ==========================================
+# CMake
+# ==========================================
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+*.cmake.user
+_deps/
+
+# Personal CMake configuration
+CMakeUserPresets.json
+
+# ==========================================
+# Visual Studio 2026
+# ==========================================
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+*.opensdf
+*.sdf
+*.cache
+
+# Visual Studio generated directories
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+
+# IntelliSense
+ipch/
+*.ipch
+
+# ==========================================
+# Compiled binaries and libraries
+# ==========================================
+
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.pch
+*.idb
+*.exp
+*.tlog/
+*.lastbuildstate
+
+# ==========================================
+# Build systems
+# ==========================================
+
+.ninja_deps
+.ninja_log
+build.ninja
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+
+Testing/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+coverage/
+
+# ==========================================
+# Package managers
+# ==========================================
+
+# vcpkg generated files
+vcpkg_installed/
+
+# Conan
+.conan/
+conanbuildinfo.*
+conaninfo.txt
+
+# ==========================================
+# Operating System
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# ==========================================
+# Editors
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo

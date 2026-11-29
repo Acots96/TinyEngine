@@ -1,0 +1,6 @@
+namespace TinyEngine
+{
+    void Initialize()
+    {
+    }
+}
